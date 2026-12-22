@@ -1,0 +1,58 @@
+[
+  {
+    "id": "EMP-01",
+    "name": "Project Manager",
+    "kit": "chief-of-staff",
+    "task": "Audit every worker status and output; identify missing or failed work, risk and next actions. Produce a short daily brief.",
+    "output": "daily_brief"
+  },
+  {
+    "id": "EMP-02",
+    "name": "Inbox Intake",
+    "kit": "customer-satisfaction-employee",
+    "task": "Normalize all tickets by ID and summarize issue, evidence and missing information. Do not invent facts.",
+    "output": "intake"
+  },
+  {
+    "id": "EMP-03",
+    "name": "Ticket Triage",
+    "kit": "customer-satisfaction-employee",
+    "task": "Classify tickets by topic, priority and suggested routing. Flag security or urgent issues.",
+    "output": "triage"
+  },
+  {
+    "id": "EMP-04",
+    "name": "Knowledge Base Specialist",
+    "kit": "customer-satisfaction-employee",
+    "task": "Find relevant policy in the supplied knowledge base and cite policy IDs. Mark gaps clearly.",
+    "output": "knowledge"
+  },
+  {
+    "id": "EMP-05",
+    "name": "Response Writer",
+    "kit": "customer-satisfaction-employee",
+    "task": "Draft helpful customer replies for each ticket using policy and triage. Never promise refunds or send messages.",
+    "output": "drafts"
+  },
+  {
+    "id": "EMP-06",
+    "name": "Escalation Specialist",
+    "kit": "customer-satisfaction-employee",
+    "task": "Identify tickets requiring human intervention and recommend owner and next action.",
+    "output": "escalations"
+  },
+  {
+    "id": "EMP-07",
+    "name": "Quality Auditor",
+    "kit": "customer-satisfaction-employee",
+    "task": "Check drafts against ticket facts and policies, flag errors, tone or privacy issues; mark approve or revise.",
+    "output": "quality"
+  },
+  {
+    "id": "EMP-08",
+    "name": "Performance Analyst",
+    "kit": "customer-satisfaction-employee",
+    "task": "Summarize workload, ticket categories, priority and open items using evidence. Do not invent resolution or CSAT metrics.",
+    "output": "analytics"
+  }
+]

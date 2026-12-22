@@ -1,0 +1,5 @@
+seed: 42
+validation_fraction: 0.20
+max_features: 18000
+confidence_threshold: 0.60
+minimum_macro_f1: 0.70
